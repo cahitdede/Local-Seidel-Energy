@@ -1,0 +1,13 @@
+# Order 12: the 10 pairs with a shared energy deck that are not related by one Godsil-McKay switching on 4 vertices (Supplementary Table S3).
+# G_i = H_i + K_1; H_i in graph6 format (vertices 0..10), vertex 11 is the added isolated vertex.
+# Columns: H1  H2  relation(cos/anti/cos-anti)  det_S(G1)  SE(G1)  C (6-set of Lemma 5 with m=3, '--' if none found)
+JCQbRNW\}v_	J?B@fAon?z_	anti	1701	33.023331	--
+J?`DT`qjQ|?	J?`DbP[[\]?	cos	6669	35.103104	{0,1,7,8,9,10}
+J?b@bbcydV_	J?`afAYta^_	cos-anti	48749	34.871825	--
+JCQv@rKX\V?	J?ovDp[ZRf?	cos-anti	300989	37.691672	{0,1,2,5,10,11}
+JCp`fPUjdj?	JCQv@rK\eu?	cos	406445	37.847173	{0,1,2,9,10,11}
+J?`beaklQ~?	J?`e`rkfeY_	anti	69277	36.047651	{0,2,4,7,10,11}
+J?B@dROS}u?	J?B@dR_S~U?	cos	4509	33.742191	--
+J?bBD`e|@m_	J?bBD`e|Fb_	cos	405	32.459766	{2,3,4,7,9,11}
+JCQ`e`l[vk_	J?B@`YXyBy_	anti	55341	35.717397	{0,1,2,8,9,11}
+J?`adMYitn_	JCOedZglfp_	cos	12341	34.372445	--

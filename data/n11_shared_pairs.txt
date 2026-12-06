@@ -1,0 +1,21 @@
+# Order 11: the 18 pairs of non-equivalent graphs with the same energy deck (Supplementary Table S1).
+# G_i = H_i + K_1; H_i in graph6 format (vertices 0..9), vertex 10 is the added isolated vertex.
+# Columns: no  H1  H2  relation(cos/anti)  det_S(G1)  |Omega(G1)|  SE(G1)  C (4-set of Lemma 5)
+1	I???FbKN?	I???FbKi_	cos	-3430	60	28.716833	{0,2,4,6}
+2	I???FbKNO	I???FbKio	cos	-3402	61	28.744563	{0,2,4,6}
+3	I?BDbbiyO	I?BDfRifo	cos	8778	72	30.652435	{0,1,2,4}
+4	I?BDfRi\O	I?otU`tZ_	anti	8550	73	30.679393	{0,1,2,4}
+5	I?BDbjMnW	I?BDbU{rw	cos	22150	77	31.352503	{0,1,2,10}
+6	I?qc~fx|W	ICXfUikTw	anti	50	82	29.009643	{0,1,2,3}
+7	I?qrfRWr_	I?qrfRWVO	cos	-24570	81	31.511168	{0,2,6,8}
+8	I?qrdpmMw	I?optX\zo	cos	-5778	83	31.193482	{2,6,8,9}
+9	I?qrfJipo	ICQeRrqNo	cos	306	82	31.218792	{0,1,3,10}
+10	I?qrfJbr_	I?q`szMNw	anti	306	82	29.890997	{0,1,3,10}
+11	I?qrfZjrw	I?AFAiu~G	anti	-286	94	29.276454	{0,1,3,10}
+12	I?qre^kww	ICQfK~w^G	cos	-6150	84	30.706445	{0,1,3,10}
+13	ICRffVwNw	I?AFAis~G	cos	130	70	29.178054	{0,1,5,8}
+14	I?qbUXm}O	ICQeRK|pw	cos	178	86	29.576497	{0,1,2,3}
+15	I?qbTyuiw	I?r@`aiXg	cos	25110	85	31.526760	{0,1,2,10}
+16	I?qbTymkw	ICXfQ~snG	cos	-5610	85	30.731329	{0,1,2,10}
+17	ICdffZk]_	I?`bMQglO	anti	5130	80	30.067378	{0,1,6,7}
+18	ICY^Nrw\_	I?BfEqtv_	cos	-9690	73	30.593607	{0,1,6,7}
