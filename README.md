@@ -2,7 +2,7 @@
 
 This repository contains the code and data for the paper
 
-> C. Dede, *Does the energy deck determine the Seidel energy? A mod 8 obstruction, a gluing lemma and an exhaustive search over two-graphs of order at most 12* (submitted to Experimental Mathematics, 2026).
+> C. Dede, *Reconstructing the Seidel energy from vertex-deleted subgraphs: theory and an exhaustive search over two-graphs* (submitted to Experimental Mathematics, 2026).
 
 The local Seidel energy of a vertex is SE_G(v) = SE(G) − SE(G − v), and the energy deck of G is the multiset {SE(G − v) : v ∈ V(G)}.
 The scripts check whether the energy deck determines the Seidel energy, by an exhaustive search over all two-graphs of order n ≤ 12,
