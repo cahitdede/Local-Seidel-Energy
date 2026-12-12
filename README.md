@@ -3,7 +3,7 @@
 This repository contains the code and data for the paper
 
 > C. Dede, [*Reconstructing the Seidel energy from vertex-deleted subgraphs: theory and an exhaustive search over two-graphs*](Manuscript.pdf) (submitted 2026),
-> with [*Supplementary Materials*](upplementary_Material.pdf)
+> with [*Supplementary Materials*](Supplementary_Material.pdf)
 
 The local Seidel energy of a vertex is SE_G(v) = SE(G) − SE(G − v), and the energy deck of G is the multiset {SE(G − v) : v ∈ V(G)}.
 The scripts check whether the energy deck determines the Seidel energy, by an exhaustive search over all two-graphs of order n ≤ 12,
